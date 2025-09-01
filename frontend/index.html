@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Sorter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Photo Sorter</h1>
+
+    <div class="menu">
+      <label>Reference Folder:</label>
+      <input type="file" id="refFolder" webkitdirectory directory />
+
+      <label>Unsorted Folder:</label>
+      <input type="file" id="unsortedFolder" webkitdirectory directory />
+
+      <label>Output Folder:</label>
+      <input type="file" id="outputFolder" webkitdirectory directory />
+
+      <button id="buildRefBtn">Build Reference</button>
+      <button id="sortBtn" disabled>Start Sorting</button>
+    </div>
+
+    <div class="progress">
+      <progress id="progressBar" value="0" max="100"></progress>
+      <pre id="statusLog"></pre>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
